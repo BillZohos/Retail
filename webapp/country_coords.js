@@ -1,0 +1,46 @@
+// country_coords.js
+// Auto-generated country coordinates for every country with sales data
+// Source: https://github.com/mledoze/countries or similar
+// Format: { 'Country Name': [lat, lon], ... }
+
+const countryCoords = {
+  'United Kingdom': [55.3781, -3.4360],
+  'Germany': [51.1657, 10.4515],
+  'Finland': [61.9241, 25.7482],
+  'France': [46.6034, 1.8883],
+  'Netherlands': [52.1326, 5.2913],
+  'EIRE': [53.1424, -7.6921],
+  'Spain': [40.4637, -3.7492],
+  'Belgium': [50.5039, 4.4699],
+  'Switzerland': [46.8182, 8.2275],
+  'Portugal': [39.3999, -8.2245],
+  'Italy': [41.8719, 12.5674],
+  'Australia': [-25.2744, 133.7751],
+  'Norway': [60.4720, 8.4689],
+  'Sweden': [60.1282, 18.6435],
+  'Denmark': [56.2639, 9.5018],
+  'Poland': [51.9194, 19.1451],
+  'Japan': [36.2048, 138.2529],
+  'USA': [37.0902, -95.7129],
+  'Canada': [56.1304, -106.3468],
+  'Cyprus': [35.1264, 33.4299],
+  'Austria': [47.5162, 14.5501],
+  'Israel': [31.0461, 34.8516],
+  'Greece': [39.0742, 21.8243],
+  'Iceland': [64.9631, -19.0208],
+  'Channel Islands': [49.3723, -2.3644],
+  'Singapore': [1.3521, 103.8198],
+  'Hong Kong': [22.3193, 114.1694],
+  'Malta': [35.9375, 14.3754],
+  'Bahrain': [26.0667, 50.5577],
+  'United Arab Emirates': [23.4241, 53.8478],
+  'Lebanon': [33.8547, 35.8623],
+  'Saudi Arabia': [23.8859, 45.0792],
+  'Czech Republic': [49.8175, 15.4730],
+  'Lithuania': [55.1694, 23.8813],
+  'Brazil': [-14.2350, -51.9253],
+  'RSA': [-30.5595, 22.9375],
+  'Turkey': [38.9637, 35.2433],
+  'European Community': [50.1109, 8.6821],
+  'Unspecified': [0, 0]
+};
